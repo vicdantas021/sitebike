@@ -1,0 +1,8 @@
+git clone https://github.com/FofuxoSibov/sitebike.git
+
+cd sitebike
+
+git remote set-url origin https://github.com/vicdantas021/sitebike.git
+
+Bash
+git push -u origin main
